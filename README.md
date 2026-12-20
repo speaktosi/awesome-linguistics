@@ -58,6 +58,7 @@ A curated list of anything remotely related to linguistics, sorted in alphabetic
 ### Resources
 * [Low Resource Languages](https://github.com/RIchardLitt/low-resource-languages) - A list of resources for conservation, development, and documentation of low resource (human) languages.
 * [Language Science Press](https://langsci-press.org/) - Language Science Press is a born-digital scholar-led open access publisher in linguistics.
+* [XO English](https://www.xoenglish.com/) - Free multi-register English concordance indexing 4.84M+ timestamped sentences across TV series, films, TED talks, and classic books with morphological and pronoun-slot search.
 
 ### Deep learning models and transformers
 
