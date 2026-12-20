@@ -54,6 +54,7 @@ A curated list of anything remotely related to linguistics, sorted in alphabetic
 * [Falko](https://www.linguistik.hu-berlin.de/de/institut/professuren/korpuslinguistik/forschung/falko)
 * [Litkey](https://www.linguistics.ruhr-uni-bochum.de/litkeycorpus/)
 * [OpinionSpam](https://github.com/hdaSprachtechnologie/OpinionSpam)
+* [XO English Corpus](https://www.xoenglish.com/) - Free 4.84M-sentence multi-register English corpus (TV, movies, TED talks, classic books) with 4-register usage distributions, pronoun-slot idiom search, and CC BY 4.0 [register & MWE benchmark datasets](https://xoenglish.github.io/exam-vocab-register-study/).
 
 ### Resources
 * [Low Resource Languages](https://github.com/RIchardLitt/low-resource-languages) - A list of resources for conservation, development, and documentation of low resource (human) languages.
